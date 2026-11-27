@@ -5,9 +5,9 @@ var story = {
 		"video":"res://placeholder.ogv",
 		"choice_type":"choice",
 		"choice_time":2,
-		"choice_1":"Click here a",
+		"choice_1":"Choice a",
 		"send_1":"hello",
-		"choice_2":"Click here b",
+		"choice_2":"Choice b",
 		"send_2":"yoyoyo",
 		"timeout":"yoyoyo"
 	},
@@ -27,22 +27,33 @@ var story = {
 }
 
 var current_node = "start"
+var last_node = "start"
 var current_type = ""
+var last_type = ""
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	load_scene("start")
 
 func load_scene(node_name: String):
+	last_node = current_node
 	current_node = node_name
 	var data = story[node_name]
+	last_type = current_type
 	current_type = data["choice_type"]
 	
 	$VideoStreamPlayer.stream = load(data["video"])
 	$VideoStreamPlayer.play()
 	
 	if current_type == "choice":
-		$VBoxContainer.visible = true
+		$VBoxContainer.visible = false
+		
+		$VBoxContainer.modulate.a = 0.0
+		$VBoxContainer.modulate.r = 1.0
+		$VBoxContainer.modulate.g = 1.0
+		$VBoxContainer.modulate.b = 1.0
+		$choiceTimer.wait_time = data["choice_time"]
+		$choiceTimer.start()
 		
 		$VBoxContainer/Choice1.text = data["choice_1"]
 		
@@ -70,3 +81,13 @@ func _on_choice_3_pressed() -> void:
 func _on_choice_4_pressed() -> void:
 	var next = story[current_node]["send_4"]
 	load_scene(next)
+
+func _on_video_stream_player_finished() -> void:
+	if current_type == "choice":
+		var next = story[current_node]["timeout"]
+		load_scene(next)
+
+func _on_choice_timer_timeout() -> void:
+	$VBoxContainer.visible = true
+	var tween = create_tween()
+	tween.tween_property($VBoxContainer, "modulate:a", 1.0, 0.25)

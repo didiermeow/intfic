@@ -22,6 +22,7 @@ layout_mode = 0
 offset_right = 1280.0
 offset_bottom = 720.0
 stream = SubResource("VideoStreamTheora_fbwmm")
+volume_db = 10.0
 expand = true
 
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=183182727]
@@ -55,10 +56,56 @@ theme = SubResource("Theme_pc8jg")
 text = "Testing testing 1234"
 icon = SubResource("NoiseTexture2D_i81ie")
 
-[node name="Timer" type="Timer" parent="." unique_id=257207096]
+[node name="dead" type="VBoxContainer" parent="." unique_id=576794869]
+visible = false
+layout_mode = 0
+offset_left = 429.0
+offset_top = 381.0
+offset_right = 851.0
+offset_bottom = 625.0
+
+[node name="Choice1" type="Button" parent="dead" unique_id=570897474]
+visible = false
+layout_mode = 2
+theme = SubResource("Theme_pc8jg")
+disabled = true
+text = "Testing testing 1234"
+icon = SubResource("NoiseTexture2D_i81ie")
+
+[node name="Choice2" type="Button" parent="dead" unique_id=1425941651]
+visible = false
+layout_mode = 2
+theme = SubResource("Theme_pc8jg")
+disabled = true
+text = "Testing testing 1234"
+icon = SubResource("NoiseTexture2D_i81ie")
+
+[node name="Choice3" type="Button" parent="dead" unique_id=1112049576]
+visible = false
+layout_mode = 2
+theme = SubResource("Theme_pc8jg")
+disabled = true
+text = "Testing testing 1234"
+icon = SubResource("NoiseTexture2D_i81ie")
+
+[node name="Choice4" type="Button" parent="dead" unique_id=1199491026]
+visible = false
+layout_mode = 2
+theme = SubResource("Theme_pc8jg")
+disabled = true
+text = "Testing testing 1234"
+icon = SubResource("NoiseTexture2D_i81ie")
+
+[node name="choiceTimer" type="Timer" parent="." unique_id=257207096]
 one_shot = true
 
+[connection signal="finished" from="VideoStreamPlayer" to="." method="_on_video_stream_player_finished"]
 [connection signal="pressed" from="VBoxContainer/Choice1" to="." method="_on_choice_1_pressed"]
 [connection signal="pressed" from="VBoxContainer/Choice2" to="." method="_on_choice_2_pressed"]
 [connection signal="pressed" from="VBoxContainer/Choice3" to="." method="_on_choice_3_pressed"]
 [connection signal="pressed" from="VBoxContainer/Choice4" to="." method="_on_choice_4_pressed"]
+[connection signal="pressed" from="dead/Choice1" to="." method="_on_choice_1_pressed"]
+[connection signal="pressed" from="dead/Choice2" to="." method="_on_choice_2_pressed"]
+[connection signal="pressed" from="dead/Choice3" to="." method="_on_choice_3_pressed"]
+[connection signal="pressed" from="dead/Choice4" to="." method="_on_choice_4_pressed"]
+[connection signal="timeout" from="choiceTimer" to="." method="_on_choice_timer_timeout"]
