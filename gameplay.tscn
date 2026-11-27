@@ -7,12 +7,37 @@ file = "res://placeholder.ogv"
 
 [sub_resource type="Theme" id="Theme_pc8jg"]
 
+[sub_resource type="InputEventAction" id="InputEventAction_pc8jg"]
+action = &"choice_1"
+
+[sub_resource type="Shortcut" id="Shortcut_i81ie"]
+events = [SubResource("InputEventAction_pc8jg")]
+
 [sub_resource type="NoiseTexture2D" id="NoiseTexture2D_i81ie"]
 width = 50
 height = 50
 
+[sub_resource type="InputEventAction" id="InputEventAction_n4psk"]
+action = &"choice_2"
+
+[sub_resource type="Shortcut" id="Shortcut_ej4tk"]
+events = [SubResource("InputEventAction_n4psk")]
+
+[sub_resource type="InputEventAction" id="InputEventAction_oe8ih"]
+action = &"choice_3"
+
+[sub_resource type="Shortcut" id="Shortcut_xuee5"]
+events = [SubResource("InputEventAction_oe8ih")]
+
+[sub_resource type="InputEventAction" id="InputEventAction_smepj"]
+action = &"choice_4"
+
+[sub_resource type="Shortcut" id="Shortcut_cbffv"]
+events = [SubResource("InputEventAction_smepj")]
+
 [node name="Control" type="Control" unique_id=642307091]
 layout_mode = 3
+anchors_preset = 0
 offset_right = 1280.0
 offset_bottom = 720.0
 script = ExtResource("1_n4psk")
@@ -35,66 +60,66 @@ offset_bottom = 625.0
 [node name="Choice1" type="Button" parent="VBoxContainer" unique_id=1660023393]
 layout_mode = 2
 theme = SubResource("Theme_pc8jg")
+shortcut = SubResource("Shortcut_i81ie")
 text = "Testing testing 1234"
 icon = SubResource("NoiseTexture2D_i81ie")
+
+[node name="Label" type="Label" parent="VBoxContainer/Choice1" unique_id=405125676]
+layout_mode = 0
+offset_left = 364.0
+offset_top = 35.0
+offset_right = 422.0
+offset_bottom = 58.0
+text = "(1)"
+horizontal_alignment = 2
 
 [node name="Choice2" type="Button" parent="VBoxContainer" unique_id=1581263463]
 layout_mode = 2
 theme = SubResource("Theme_pc8jg")
+shortcut = SubResource("Shortcut_ej4tk")
 text = "Testing testing 1234"
 icon = SubResource("NoiseTexture2D_i81ie")
+
+[node name="Label" type="Label" parent="VBoxContainer/Choice2" unique_id=1926241837]
+layout_mode = 0
+offset_left = 364.0
+offset_top = 35.0
+offset_right = 422.0
+offset_bottom = 58.0
+text = "(2)"
+horizontal_alignment = 2
 
 [node name="Choice3" type="Button" parent="VBoxContainer" unique_id=1331220938]
 layout_mode = 2
 theme = SubResource("Theme_pc8jg")
+shortcut = SubResource("Shortcut_xuee5")
 text = "Testing testing 1234"
 icon = SubResource("NoiseTexture2D_i81ie")
+
+[node name="Label" type="Label" parent="VBoxContainer/Choice3" unique_id=1728273241]
+layout_mode = 0
+offset_left = 364.0
+offset_top = 35.0
+offset_right = 422.0
+offset_bottom = 58.0
+text = "(3)"
+horizontal_alignment = 2
 
 [node name="Choice4" type="Button" parent="VBoxContainer" unique_id=663203578]
 layout_mode = 2
 theme = SubResource("Theme_pc8jg")
+shortcut = SubResource("Shortcut_cbffv")
 text = "Testing testing 1234"
 icon = SubResource("NoiseTexture2D_i81ie")
 
-[node name="dead" type="VBoxContainer" parent="." unique_id=576794869]
-visible = false
+[node name="Label" type="Label" parent="VBoxContainer/Choice4" unique_id=655326598]
 layout_mode = 0
-offset_left = 429.0
-offset_top = 381.0
-offset_right = 851.0
-offset_bottom = 625.0
-
-[node name="Choice1" type="Button" parent="dead" unique_id=570897474]
-visible = false
-layout_mode = 2
-theme = SubResource("Theme_pc8jg")
-disabled = true
-text = "Testing testing 1234"
-icon = SubResource("NoiseTexture2D_i81ie")
-
-[node name="Choice2" type="Button" parent="dead" unique_id=1425941651]
-visible = false
-layout_mode = 2
-theme = SubResource("Theme_pc8jg")
-disabled = true
-text = "Testing testing 1234"
-icon = SubResource("NoiseTexture2D_i81ie")
-
-[node name="Choice3" type="Button" parent="dead" unique_id=1112049576]
-visible = false
-layout_mode = 2
-theme = SubResource("Theme_pc8jg")
-disabled = true
-text = "Testing testing 1234"
-icon = SubResource("NoiseTexture2D_i81ie")
-
-[node name="Choice4" type="Button" parent="dead" unique_id=1199491026]
-visible = false
-layout_mode = 2
-theme = SubResource("Theme_pc8jg")
-disabled = true
-text = "Testing testing 1234"
-icon = SubResource("NoiseTexture2D_i81ie")
+offset_left = 364.0
+offset_top = 35.0
+offset_right = 422.0
+offset_bottom = 58.0
+text = "(4)"
+horizontal_alignment = 2
 
 [node name="choiceTimer" type="Timer" parent="." unique_id=257207096]
 one_shot = true
@@ -104,8 +129,4 @@ one_shot = true
 [connection signal="pressed" from="VBoxContainer/Choice2" to="." method="_on_choice_2_pressed"]
 [connection signal="pressed" from="VBoxContainer/Choice3" to="." method="_on_choice_3_pressed"]
 [connection signal="pressed" from="VBoxContainer/Choice4" to="." method="_on_choice_4_pressed"]
-[connection signal="pressed" from="dead/Choice1" to="." method="_on_choice_1_pressed"]
-[connection signal="pressed" from="dead/Choice2" to="." method="_on_choice_2_pressed"]
-[connection signal="pressed" from="dead/Choice3" to="." method="_on_choice_3_pressed"]
-[connection signal="pressed" from="dead/Choice4" to="." method="_on_choice_4_pressed"]
 [connection signal="timeout" from="choiceTimer" to="." method="_on_choice_timer_timeout"]

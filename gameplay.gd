@@ -49,9 +49,6 @@ func load_scene(node_name: String):
 		$VBoxContainer.visible = false
 		
 		$VBoxContainer.modulate.a = 0.0
-		$VBoxContainer.modulate.r = 1.0
-		$VBoxContainer.modulate.g = 1.0
-		$VBoxContainer.modulate.b = 1.0
 		$choiceTimer.wait_time = data["choice_time"]
 		$choiceTimer.start()
 		
