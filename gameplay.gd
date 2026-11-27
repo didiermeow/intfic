@@ -31,6 +31,8 @@ var last_node = "start"
 var current_type = ""
 var last_type = ""
 
+var story_variables = {}
+
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	load_scene("start")
@@ -60,6 +62,10 @@ func load_scene(node_name: String):
 		$VBoxContainer/Choice3.visible = data.has("choice_3")
 		$VBoxContainer/Choice4.text = data["choice_4"] if data.has("choice_4") else ""
 		$VBoxContainer/Choice4.visible = data.has("choice_4")
+		
+		if data.has("set_vars"):
+			for k in data["set.vars"]:
+				story_variables[k] = data["set_vars"][k]
 	elif current_type == "end":
 		$VBoxContainer.visible = false
 
@@ -83,6 +89,8 @@ func _on_video_stream_player_finished() -> void:
 	if current_type == "choice":
 		var next = story[current_node]["timeout"]
 		load_scene(next)
+	elif current_type == "end":
+		get_tree().change_scene_to_file("res://menu.tscn")
 
 func _on_choice_timer_timeout() -> void:
 	$VBoxContainer.visible = true
