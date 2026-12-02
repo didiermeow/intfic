@@ -1,0 +1,11 @@
+{
+	"title":"Showing the case",
+	"description":"Episode showing all things you can do here",
+	"type":"episode",
+	"multEndings":true,
+	"endingNames":["holy","moly","guacamole"],
+	"areSecret":[false,false,true],
+	"variables":{
+		"test01":"Number"
+	}
+}

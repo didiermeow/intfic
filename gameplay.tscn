@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://dclfbjj1mdrpt"]
 
 [ext_resource type="Script" uid="uid://d11l46m0sskpx" path="res://gameplay.gd" id="1_n4psk"]
+[ext_resource type="Texture2D" uid="uid://dk3nnkdoxh0r" path="res://icon.svg" id="2_ej4tk"]
 
 [sub_resource type="VideoStreamTheora" id="VideoStreamTheora_fbwmm"]
 file = "res://placeholder.ogv"
@@ -51,6 +52,7 @@ volume_db = 10.0
 expand = true
 
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=183182727]
+visible = false
 layout_mode = 0
 offset_left = 429.0
 offset_top = 381.0
@@ -123,6 +125,20 @@ horizontal_alignment = 2
 
 [node name="choiceTimer" type="Timer" parent="." unique_id=257207096]
 one_shot = true
+
+[node name="qte" type="TextureButton" parent="." unique_id=1363996119]
+visible = false
+layout_mode = 0
+offset_left = 800.0
+offset_top = 150.0
+offset_right = 950.0
+offset_bottom = 300.0
+texture_normal = ExtResource("2_ej4tk")
+texture_pressed = ExtResource("2_ej4tk")
+texture_hover = ExtResource("2_ej4tk")
+texture_disabled = ExtResource("2_ej4tk")
+texture_focused = ExtResource("2_ej4tk")
+stretch_mode = 4
 
 [connection signal="finished" from="VideoStreamPlayer" to="." method="_on_video_stream_player_finished"]
 [connection signal="pressed" from="VBoxContainer/Choice1" to="." method="_on_choice_1_pressed"]
