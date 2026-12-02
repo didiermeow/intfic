@@ -1,7 +1,8 @@
 [gd_scene format=3 uid="uid://dclfbjj1mdrpt"]
 
 [ext_resource type="Script" uid="uid://d11l46m0sskpx" path="res://gameplay.gd" id="1_n4psk"]
-[ext_resource type="Texture2D" uid="uid://dk3nnkdoxh0r" path="res://icon.svg" id="2_ej4tk"]
+[ext_resource type="Texture2D" uid="uid://kxv3g70pbohw" path="res://images/keyboardkey.png" id="2_oe8ih"]
+[ext_resource type="Texture2D" uid="uid://byuce2dt023n0" path="res://images/keyboardpressed.png" id="3_xuee5"]
 
 [sub_resource type="VideoStreamTheora" id="VideoStreamTheora_fbwmm"]
 file = "res://placeholder.ogv"
@@ -44,6 +45,7 @@ offset_bottom = 720.0
 script = ExtResource("1_n4psk")
 
 [node name="VideoStreamPlayer" type="VideoStreamPlayer" parent="." unique_id=753711297]
+visible = false
 layout_mode = 0
 offset_right = 1280.0
 offset_bottom = 720.0
@@ -127,17 +129,16 @@ horizontal_alignment = 2
 one_shot = true
 
 [node name="qte" type="TextureButton" parent="." unique_id=1363996119]
-visible = false
 layout_mode = 0
 offset_left = 800.0
 offset_top = 150.0
 offset_right = 950.0
 offset_bottom = 300.0
-texture_normal = ExtResource("2_ej4tk")
-texture_pressed = ExtResource("2_ej4tk")
-texture_hover = ExtResource("2_ej4tk")
-texture_disabled = ExtResource("2_ej4tk")
-texture_focused = ExtResource("2_ej4tk")
+texture_normal = ExtResource("2_oe8ih")
+texture_pressed = ExtResource("3_xuee5")
+texture_hover = ExtResource("2_oe8ih")
+texture_disabled = ExtResource("3_xuee5")
+texture_focused = ExtResource("2_oe8ih")
 stretch_mode = 4
 
 [connection signal="finished" from="VideoStreamPlayer" to="." method="_on_video_stream_player_finished"]

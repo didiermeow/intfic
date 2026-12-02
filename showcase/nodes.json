@@ -1,12 +1,12 @@
 {
-	"startnode":1,
-	"nodes":[
-		{
-			"mediatype":"video",
-			"media":"start.ogv",
-			"startat":2,
-			"nodetype":"choice",
-			"choice":{}
-		}
-	]
+  "startnode":1,
+  "nodes":[
+    {
+      "mediatype":"video",
+      "media":"start.ogv",
+      "startat":2,
+      "nodetype":"choice",
+      "choice":{}
+    }
+  ]
 }
