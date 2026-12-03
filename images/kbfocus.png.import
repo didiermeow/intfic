@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://kxv3g70pbohw"
-path="res://.godot/imported/keyboardkey.png-b4fbc5657b54bd43b907151f39627167.ctex"
+uid="uid://ia3kin6l57v5"
+path="res://.godot/imported/kbfocus.png-4d1e22dc64f07f32e5985d4fb48ad2d6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://images/keyboardkey.png"
-dest_files=["res://.godot/imported/keyboardkey.png-b4fbc5657b54bd43b907151f39627167.ctex"]
+source_file="res://images/kbfocus.png"
+dest_files=["res://.godot/imported/kbfocus.png-4d1e22dc64f07f32e5985d4fb48ad2d6.ctex"]
 
 [params]
 

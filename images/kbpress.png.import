@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://byuce2dt023n0"
-path="res://.godot/imported/keyboardpressed.png-ecd5638b8c74671cc303df03c31c4fe8.ctex"
+path="res://.godot/imported/kbpress.png-f5b1c6e6b5749dc00472358c23299e65.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://images/keyboardpressed.png"
-dest_files=["res://.godot/imported/keyboardpressed.png-ecd5638b8c74671cc303df03c31c4fe8.ctex"]
+source_file="res://images/kbpress.png"
+dest_files=["res://.godot/imported/kbpress.png-f5b1c6e6b5749dc00472358c23299e65.ctex"]
 
 [params]
 
