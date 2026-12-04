@@ -1,0 +1,179 @@
+[gd_scene format=3 uid="uid://5r4aden6yj88"]
+
+[node name="StoryNode" type="GraphNode" unique_id=1838862774]
+offset_right = 9.0
+offset_bottom = 55.0
+title = "Choice Node"
+slot/0/left_enabled = true
+slot/0/left_type = 0
+slot/0/left_color = Color(1, 1, 1, 1)
+slot/0/left_icon = null
+slot/0/right_enabled = false
+slot/0/right_type = 0
+slot/0/right_color = Color(1, 1, 1, 1)
+slot/0/right_icon = null
+slot/0/draw_stylebox = true
+slot/1/left_enabled = false
+slot/1/left_type = 0
+slot/1/left_color = Color(1, 1, 1, 1)
+slot/1/left_icon = null
+slot/1/right_enabled = false
+slot/1/right_type = 0
+slot/1/right_color = Color(1, 1, 1, 1)
+slot/1/right_icon = null
+slot/1/draw_stylebox = true
+slot/2/left_enabled = false
+slot/2/left_type = 0
+slot/2/left_color = Color(1, 1, 1, 1)
+slot/2/left_icon = null
+slot/2/right_enabled = true
+slot/2/right_type = 0
+slot/2/right_color = Color(1, 0, 0, 1)
+slot/2/right_icon = null
+slot/2/draw_stylebox = false
+slot/3/left_enabled = false
+slot/3/left_type = 0
+slot/3/left_color = Color(1, 1, 1, 1)
+slot/3/left_icon = null
+slot/3/right_enabled = true
+slot/3/right_type = 0
+slot/3/right_color = Color(0.5019608, 1, 0, 1)
+slot/3/right_icon = null
+slot/3/draw_stylebox = true
+slot/4/left_enabled = false
+slot/4/left_type = 0
+slot/4/left_color = Color(1, 1, 1, 1)
+slot/4/left_icon = null
+slot/4/right_enabled = true
+slot/4/right_type = 0
+slot/4/right_color = Color(0, 1, 1, 1)
+slot/4/right_icon = null
+slot/4/draw_stylebox = true
+slot/5/left_enabled = false
+slot/5/left_type = 0
+slot/5/left_color = Color(1, 1, 1, 1)
+slot/5/left_icon = null
+slot/5/right_enabled = true
+slot/5/right_type = 0
+slot/5/right_color = Color(0.5019608, 0, 1, 1)
+slot/5/right_icon = null
+slot/5/draw_stylebox = true
+slot/6/left_enabled = false
+slot/6/left_type = 0
+slot/6/left_color = Color(1, 1, 1, 1)
+slot/6/left_icon = null
+slot/6/right_enabled = false
+slot/6/right_type = 0
+slot/6/right_color = Color(1, 1, 1, 1)
+slot/6/right_icon = null
+slot/6/draw_stylebox = true
+
+[node name="videoandvars" type="HBoxContainer" parent="." unique_id=1108996356]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="videoandvars" unique_id=883810293]
+layout_mode = 2
+text = "Video:"
+
+[node name="videofile" type="LineEdit" parent="videoandvars" unique_id=2013208553]
+custom_minimum_size = Vector2(82, 0)
+layout_mode = 2
+placeholder_text = "video.ogv"
+
+[node name="Label2" type="Label" parent="videoandvars" unique_id=17424071]
+layout_mode = 2
+text = "Set Variables:"
+
+[node name="setvariables" type="CheckBox" parent="videoandvars" unique_id=1110205275]
+layout_mode = 2
+
+[node name="varchange" type="ScrollContainer" parent="." unique_id=2077329956]
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="varchange" unique_id=1003349715]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="varchange/VBoxContainer" unique_id=809220501]
+layout_mode = 2
+
+[node name="OptionButton" type="OptionButton" parent="varchange/VBoxContainer/HBoxContainer" unique_id=809106290]
+layout_mode = 2
+selected = 0
+search_bar_enabled = true
+item_count = 1
+popup/item_0/text = "var"
+popup/item_0/id = 0
+
+[node name="OptionButton2" type="OptionButton" parent="varchange/VBoxContainer/HBoxContainer" unique_id=1386775984]
+layout_mode = 2
+selected = 0
+item_count = 3
+popup/item_0/text = "="
+popup/item_0/id = 0
+popup/item_1/text = "+="
+popup/item_1/id = 1
+popup/item_2/text = "-="
+popup/item_2/id = 2
+
+[node name="SpinBox" type="SpinBox" parent="varchange/VBoxContainer/HBoxContainer" unique_id=49952977]
+layout_mode = 2
+step = 0.5
+allow_greater = true
+allow_lesser = true
+
+[node name="choice1" type="HBoxContainer" parent="." unique_id=602006010]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="choice1" unique_id=825756078]
+layout_mode = 2
+text = "Choice 1:"
+
+[node name="choicename" type="LineEdit" parent="choice1" unique_id=599627244]
+layout_mode = 2
+
+[node name="choice2" type="HBoxContainer" parent="." unique_id=1741260406]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="choice2" unique_id=495095370]
+layout_mode = 2
+text = "Choice 2:"
+
+[node name="choicename" type="LineEdit" parent="choice2" unique_id=1824742155]
+layout_mode = 2
+
+[node name="choice3" type="HBoxContainer" parent="." unique_id=1809035628]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="choice3" unique_id=1263230091]
+layout_mode = 2
+text = "Choice 3:"
+
+[node name="choicename" type="LineEdit" parent="choice3" unique_id=523476449]
+layout_mode = 2
+
+[node name="choice4" type="HBoxContainer" parent="." unique_id=482071452]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="choice4" unique_id=1757522773]
+layout_mode = 2
+text = "Choice 4:"
+
+[node name="choicename" type="LineEdit" parent="choice4" unique_id=1252503149]
+layout_mode = 2
+
+[node name="startat" type="HBoxContainer" parent="." unique_id=223954272]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="startat" unique_id=144242438]
+layout_mode = 2
+text = "Start choice at:"
+
+[node name="seconds" type="SpinBox" parent="startat" unique_id=1625741045]
+custom_minimum_size = Vector2(120, 0)
+layout_mode = 2
+max_value = 8.446744073709552e+18
+step = 0.5
+value = 3.0
+allow_greater = true
+suffix = "s"
